@@ -4,6 +4,11 @@ Dr. Issac Immanuel's public portfolio site, served by GitHub Pages at **issacimm
 
 **Everything in this repo is public, including this file.** Never add private notes, skill gaps, unfinished work or personal identifiers.
 
+## Where to edit
+- The primary copy of this repo is on a private server. This GitHub repo is a push mirror of it: every push to the primary overwrites GitHub.
+- Make every change in the primary. A commit made directly on GitHub (web editor, merged PR, Pages settings) is wiped at the next sync.
+- To change the custom domain, edit `CNAME` in the primary. Don't change it in GitHub's Pages settings, which commits a new `CNAME` on GitHub.
+
 ## Site
 - A static site: `index.html` holds the markup, styles and script in one file. There is no build step.
 - `CNAME` (issacimmanuel.in) and `.nojekyll` are required for hosting. Don't delete or rename them.
